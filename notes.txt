@@ -1,0 +1,24 @@
+For making an E_Commerce website we must have some main folder that we worked on 
+
+Folders = {
+    "views": For Template,
+    "public": For static Files,
+    "models": Collection of Schemas,
+    "routes": Routes 
+}
+
+express.Routes() ==> mini instance/server
+
+Task 1: We have to Connect the Server Successfully.
+
+Task 2: We have to Connect the Database with our Server.
+
+Task 3: Make a Collection of Schema in models group.
+
+Task 4: Add Initial(or dummy) Data in our website. (seed.js)
+
+Task 5: To show the Products from the Database.
+
+Q. Session kya store karta hai?
+Ans. Key Value Pairs 
+    It is server site storage.
